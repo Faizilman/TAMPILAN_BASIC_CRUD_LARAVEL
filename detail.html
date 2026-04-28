@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Product Baju</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-gray-100 p-6 md:p-12">
+    <nav class="w-full sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm mb-8">
+
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+         <div class="flex justify-between items-center h-20">
+
+               <div class="flex-shrink-0">
+                  <a href="/" class="text-2xl font-bold tracking-tight text-gray-900">
+                     STUDIO<span class="text-blue-600">.</span>
+                  </a>
+               </div>
+         </div>
+      </div>
+   </nav>
+
+   <div class="max-w-6xl mx-auto">
+      <nav class="flex items-center space-x-2 text-sm text-gray-400 mb-4">
+         <a href="/" class="hover:text-indigo-600">Produk</a>
+         <span>/</span>
+         <span class="text-gray-800">Detail Produk</span>
+      </nav>
+
+      <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-8 mb-10 gap-4">
+         <div>
+            <div class="flex items-center space-x-3 mb-2">
+               <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight">Kaos Polos Premium Ultra-Soft</h1>
+               <span
+                  class="px-3 py-1 bg-green-100 text-green-700 text-xs font-bold rounded-full uppercase">Tersedia</span>
+            </div>
+            <p class="text-gray-500">ID Produk: <span class="font-mono text-gray-900">#PROD-9921</span></p>
+         </div>
+         <div class="flex space-x-3">
+            <button
+               class="px-8 py-2.5 bg-indigo-600 text-white rounded-full font-bold text-sm shadow-lg shadow-indigo-100 hover:bg-indigo-700 transition">
+               <i class="fas fa-edit mr-2"></i> Edit Produk
+            </button>
+         </div>
+      </div>
+
+      <div class="space-y-12">
+         <section class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="space-y-4">
+               <h3 class="text-lg font-bold text-gray-800">Tampilan Visual</h3>
+               <div class="aspect-square bg-gray-100 rounded-3xl overflow-hidden border border-gray-100 shadow-sm">
+                  <img
+                     src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=80"
+                     class="w-full h-full object-cover" alt="Product Image">
+               </div>
+            </div>
+
+            <div class="md:col-span-2 space-y-8">
+               <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-3">Deskripsi
+                     Produk</label>
+                  <p class="text-gray-700 leading-relaxed text-lg">
+                     Terbuat dari bahan 100% serat bambu alami yang memberikan sirkulasi udara maksimal dan efek sejuk
+                     di kulit.
+                     Potongan <span class="font-semibold italic text-indigo-600">regular fit</span> yang modern
+                     memastikan kenyamanan sepanjang hari untuk aktivitas kasual maupun formal.
+                  </p>
+               </div>
+
+               <div class="grid grid-cols-2 gap-6">
+                  <div class="p-4 bg-gray-50 rounded-2xl">
+                     <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Kategori</label>
+                     <p class="font-bold text-gray-800 text-lg">Pakaian Pria</p>
+                  </div>
+                  <div class="p-4 bg-gray-50 rounded-2xl">
+                     <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Bahan</label>
+                     <p class="font-bold text-gray-800 text-lg">Serat Bambu</p>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <hr class="border-gray-100">
+
+         <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+               <h3 class="text-lg font-bold text-gray-800">Informasi Penjualan</h3>
+               <p class="text-sm text-gray-500">Data performa stok dan harga unit saat ini.</p>
+            </div>
+            <div class="md:col-span-2">
+               <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  <div class="border-l-4 border-indigo-600 pl-6">
+                     <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Harga
+                        Jual</label>
+                     <p class="text-3xl font-extrabold text-gray-900">Rp 125.000</p>
+                  </div>
+                  <div class="border-l-4 border-gray-200 pl-6">
+                     <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1">Stok
+                        Gudang</label>
+                     <p class="text-3xl font-extrabold text-gray-900">120 <span
+                           class="text-sm font-medium text-gray-400">Pcs</span></p>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <hr class="border-gray-100">
+
+         <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+               <h3 class="text-lg font-bold text-gray-800">Informasi Tambahan</h3>
+               <p class="text-sm text-gray-500">Metadata produk untuk manajemen internal.</p>
+            </div>
+            <div class="md:col-span-2 grid grid-cols-2 gap-y-6">
+               <div>
+                  <label class="block text-[10px] font-bold uppercase tracking-widest text-gray-400">Dibuat Pada</label>
+                  <p class="text-sm font-semibold text-gray-700">12 Jan 2024</p>
+               </div>
+               <div>
+                  <label class="block text-[10px] font-bold uppercase tracking-widest text-gray-400">Update
+                     Terakhir</label>
+                  <p class="text-sm font-semibold text-gray-700">28 Feb 2024, 14:20</p>
+               </div>
+               <div>
+                  <label class="block text-[10px] font-bold uppercase tracking-widest text-gray-400">Berat
+                     Produk</label>
+                  <p class="text-sm font-semibold text-gray-700">250 gram</p>
+               </div>
+            </div>
+         </section>
+
+         <div class="pt-10 flex items-center justify-between border-t border-gray-100">
+            <p class="text-xs text-gray-400 italic text-right">
+               *Pastikan data selalu sinkron dengan stok fisik di gudang.
+            </p>
+         </div>
+      </div>
+   </div>
+</body>
+
+</html>
